@@ -1,5 +1,7 @@
 # LiftLog for Mac
 
+> **Moved.** This app now lives in the [`Mac/` folder of the LiftLog repo](https://github.com/SaiNissankula/LiftLog/tree/main/Mac), next to the iPhone and watch apps and the shared data model, with this repo's full history. This repo is archived and read-only.
+
 A routine builder for [LiftLog](https://github.com/SaiNissankula/LiftLog), the strength logger for iPhone. Plan on the big screen and lift with the phone.
 
 ![Routine builder](docs/routine-builder.png)
